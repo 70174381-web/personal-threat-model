@@ -3,7 +3,7 @@
 ```
 ╔═══════════════════════════════════════════════╗
 ║                                               ║
-║        🛡️   PERSONAL THREAT MODEL   🛡️         ║
+║        🛡️   PERSONAL THREAT MODEL   🛡️        ║
 ║                                               ║
 ║   Know what you protect. Know who's after it. ║
 ║   Know where your defenses are thin.          ║
